@@ -35,7 +35,6 @@ import {
   Layers,
   Github,
   Twitter,
-  X,
 } from "lucide-react";
 import type { Campaign } from "@/lib/chainfund-types";
 import campaignAi from "@/assets/campaign-ai.jpg";

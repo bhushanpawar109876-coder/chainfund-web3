@@ -82,6 +82,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:description", content: "Milestone-based Web3 crowdfunding secured by automated on-chain agreements." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "ChainFund — Decentralized Crowdfunding" },
+      { name: "twitter:description", content: "Milestone-based Web3 crowdfunding secured by automated on-chain agreements." },
+      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/68cabc6f-0bd5-446f-97ca-1dc62fd5177f" },
+      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/68cabc6f-0bd5-446f-97ca-1dc62fd5177f" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },

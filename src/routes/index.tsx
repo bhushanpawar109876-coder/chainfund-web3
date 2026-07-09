@@ -108,10 +108,6 @@ const WALLETS = [
   { id: "coinbase", name: "Coinbase Wallet", desc: "Self-custody by Coinbase", color: "from-indigo-400 to-blue-600" },
 ];
 
-function shortAddress(a: string) {
-  return a;
-}
-
 function ChainFundPage() {
   const [campaigns, setCampaigns] = useState<Campaign[]>(INITIAL_CAMPAIGNS);
   const [walletOpen, setWalletOpen] = useState(false);
